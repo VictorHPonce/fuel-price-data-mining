@@ -1,0 +1,14 @@
+services:
+  data-science:
+    image: jupyter/scipy-notebook:latest
+    container_name: gasolineras_analysis
+    ports:
+      - "8888:8888"
+    volumes:
+      - .:/home/jovyan/work
+    environment:
+      - JUPYTER_ENABLE_LAB=yes
+      - JUPYTER_TOKEN=docker
+    command: >
+      bash -c "pip install -r work/requirements.txt && 
+               start-notebook.sh --NotebookApp.token='docker'"

@@ -1,0 +1,10 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python temporales
+__pycache__/
+*.pyc
+
+# Datos pesados (opcional, si el CSV es muy grande)
+# data/gasolineras.csv
